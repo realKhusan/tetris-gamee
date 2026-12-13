@@ -66,12 +66,6 @@ export function TetrisGame() {
           <div className="action-row"><Button variant="outline" onClick={() => dispatch('restart')}><RotateCcw data-icon="inline-start" /> Qayta boshlash</Button><Button variant="outline" onClick={() => dispatch('pause')} disabled={game.status === 'ready' || game.status === 'over'} aria-label={game.status === 'paused' ? 'Davom etish' : 'Pauza'}>{game.status === 'paused' ? <Play /> : <Pause />}</Button></div>
         </aside>
       </div>
-      <MiniPiece kind={6} />
-      <MiniPiece kind={5} />
-      <MiniPiece kind={4} />
-      <MiniPiece kind={3} />
-      <MiniPiece kind={2} />
-      <MiniPiece kind={1} />
       <div className="mobile-controls" aria-label="Mobil boshqaruv"><Button variant="outline" onClick={() => dispatch('left')} aria-label="Chapga"><ArrowLeft /></Button><Button variant="outline" onClick={() => dispatch('right')} aria-label="O‘ngga"><ArrowRight /></Button><Button variant="outline" onClick={() => dispatch('rotate')} aria-label="Aylantirish"><ArrowUp /></Button><Button variant="outline" onClick={() => dispatch('down')} aria-label="Pastga"><ArrowDown /></Button><Button variant="outline" onClick={() => dispatch('drop')} aria-label="Darhol tushirish"><ArrowDownToLine /></Button></div>
       <footer><span>© 2026 BLOCKSPACE <span className="footer-divider">/</span> BIR BLOKDA BIR OLAM</span><span><Volume2 size={14} /> OVOZSIZ REJIM</span></footer>
     </main>
